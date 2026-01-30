@@ -37,7 +37,7 @@ input, textarea {
 }
 
 textarea {
-	width: 94%;
+	width: 95.8%;
 	height: 200px;
 }
 
@@ -62,7 +62,12 @@ article p {
 	font-size: 1.4rem;
 }
 
-
+article small {
+	display: block;
+	color: #999;
+	margin: .6rem 0;
+	font-style: italic;
+}
 
 
 
